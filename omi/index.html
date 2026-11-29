@@ -19,8 +19,9 @@ h2 { font-size: 1.1rem; margin: 2rem 0 .5rem; }
 .card b { font-weight: 900; }
 a { color: var(--lime); font-weight: 700; }
 .card a { color: #2F5BFF; }
-/* 앱 받기 버튼 (출시 전에는 TestFlight 베타, 출시 뒤에는 App Store 링크로 바꾼다) */
+/* 앱 받기 버튼 (2026-11-28 App Store 출시 뒤 App Store 링크, TestFlight 베타는 아래 작은 줄) */
 a.get { display: block; text-align: center; background: var(--lime); color: var(--text); text-decoration: none; font-weight: 900; font-size: 1.15rem; padding: 14px 16px; border: 2.5px solid var(--text); border-radius: 16px; box-shadow: 4px 4px 0 var(--text); margin: 12px 0 4px; }
+.card p.sub { font-size: .9rem; color: var(--muted); margin-top: 10px; }
 ol { margin: .3rem 0; padding-left: 1.3rem; }
 /* 이름 읽는 법: OMI(오미) = 오늘 뭐 입지?의 머리글자 */
 .name { margin: 0 0 4px; font-size: .95rem; }
@@ -33,17 +34,13 @@ ol { margin: .3rem 0; padding-left: 1.3rem; }
   <img class="icon" src="icon.png" alt="OMI 앱 아이콘">
   <p class="name">OMI는 <b>‘오미’</b>라고 읽어요. <b>오</b>늘 <b>뭐</b> <b>입</b>지?의 머리글자예요.</p>
   <h1>아침마다<br><span>뭐 입지?</span></h1>
-  <p>내가 찍어 넣은 옷으로, 오늘 날씨와 상황에 맞는 코디를 골라 드려요.</p>
+  <p>내 옷장에 있는 옷으로, 오늘 날씨와 상황에 맞는 코디를 골라 드려요.</p>
 
   <h2 id="get">앱 받기 (iPhone)</h2>
   <div class="card">
-    <p>지금은 출시 전 베타라 Apple의 <b>TestFlight</b> 앱으로 받아요. 무료예요.</p>
-    <ol>
-      <li>App Store에서 <a href="https://apps.apple.com/app/testflight/id899247664">TestFlight</a>를 받아요.</li>
-      <li>아래 버튼을 눌러 OMI 베타에 들어와요.</li>
-      <li>TestFlight에서 '설치'를 누르면 끝!</li>
-    </ol>
-    <a class="get" href="https://testflight.apple.com/join/yDfnwxsk">OMI 베타 받기</a>
+    <p>App Store에서 무료로 받을 수 있어요. iOS 17 이상 iPhone에서 써요.</p>
+    <a class="get" href="https://apps.apple.com/kr/app/id6833784147">App Store에서 받기</a>
+    <p class="sub">안드로이드 앱은 준비 중이에요. 새 기능을 먼저 써 보고 싶다면 <a href="https://testflight.apple.com/join/yDfnwxsk">TestFlight 베타</a>에 들어와도 돼요.</p>
   </div>
 
   <h2>자주 묻는 것</h2>
@@ -61,7 +58,7 @@ ol { margin: .3rem 0; padding-left: 1.3rem; }
   </div>
   <div class="card">
     <p><b>돈을 내야 하나요? AI 기능은 마음껏 써도 되나요?</b></p>
-    <p>지금은 모든 기능이 무료예요. 서비스를 안정적으로 지키려고 AI 기능(코디 추천, 옷 정보 읽기, 주문 내역·상품·거울 셀카 읽기, AI 스타일리스트)마다 하루 사용량 한도가 있어요. 보통은 닿지 않을 만큼 넉넉하고, 닿으면 하루가 지나 다시 쓸 수 있어요. 코디 묻기(AI 스타일리스트)는 한 달 150번, 착장 보기는 한 달 20장까지 쓸 수 있고, 지금까지 쓴 횟수는 앱 나 탭의 'AI 사용 현황'에서 볼 수 있어요.</p>
+    <p>지금은 모든 기능이 무료예요. 서비스를 안정적으로 지키려고 AI 기능(코디 추천, 옷 정보 읽기, 주문 내역·상품 읽기, AI 스타일리스트)마다 하루 사용량 한도가 있어요. 보통은 닿지 않을 만큼 넉넉하고, 닿으면 하루가 지나 다시 쓸 수 있어요. 코디 묻기(AI 스타일리스트)는 한 달 150번, 착장 보기는 한 달 20장까지 쓸 수 있고, 지금까지 쓴 횟수는 앱 나 탭의 'AI 사용 현황'에서 볼 수 있어요.</p>
     <p>AI 스타일리스트에게 묻기(코디 묻기), 착장 보기, 살까 말까는 앞으로 'OMI 플러스'(구독)에서 더 많이 쓰게 될 기능이에요. 출시 기념으로 지금은 무료이고, 앱에서는 '지금 무료' 표시가 붙어 있어요. 오늘의 코디, 옷 넣기, 옷장 리포트, 다음에 살 옷, 판매 글은 계속 무료예요.</p>
   </div>
   <div class="card">
