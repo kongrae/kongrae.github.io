@@ -73,7 +73,8 @@
   }
   // 실제 로그인일 때만 머리 밑에 한 줄: 무엇이 실제고 무엇이 아직 예시인지
   function drawNotice(text) {
-    if (!live || startLike()) return;
+    // 개발용 안내라 맥 안 서버에 붙었을 때만 보인다(공개 웹에서는 숨김)
+    if (!live || startLike() || !/127\.0\.0\.1|localhost/.test(CFG.supabaseUrl)) return;
     let n = $('#devnote');
     if (!n) {
       n = document.createElement('div');
